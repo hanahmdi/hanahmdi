@@ -1,6 +1,6 @@
 # Hannaneh Sadat Ahmadi
 
-**Electrical Engineering | Control Systems & Robotics**
+**Electrical Engineering | Control Systems**
 
 I'm an electrical engineering student interested in control systems, robotics, computer vision, and embedded systems. My work combines mathematical modeling, simulation, programming, and hands-on engineering.
 
